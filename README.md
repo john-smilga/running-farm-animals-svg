@@ -1,5 +1,9 @@
 # Running Farm Animals SVG
 
+**[Live demo](https://running-farm-animals.netlify.app/)**
+
+![A cow runs in, brakes and backs into place, then swaps with a pig](./preview.gif)
+
 A cow and a pig that run onto the screen, brake, back up into place and stand there breathing. Switch between them and one runs out as the other runs in.
 
 There is no video, GIF, sprite sheet or animation library. Each animal is a single flat SVG outline, moved with code.
