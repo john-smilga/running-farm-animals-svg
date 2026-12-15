@@ -18,7 +18,7 @@ type Bones = Pick<LegShape, "root" | "elbow" | "knee" | "foot" | "bones">;
 
 const minus = (a: Point, b: Point): Point => [a[0] - b[0], a[1] - b[1]];
 
-function lengths({ root, elbow, bones }: Bones, foot: Point): readonly [Point, Point] {
+export function lengths({ root, elbow, bones }: Bones, foot: Point): readonly [Point, Point] {
   if (!bones) return [minus(elbow, root), minus(foot, elbow)];
   const [thigh, shin] = [minus(bones.stifle, root), minus(foot, bones.hock)];
   return [[thigh[0] + shin[0], thigh[1] + shin[1]], minus(bones.hock, bones.stifle)];
